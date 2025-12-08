@@ -3,4 +3,5 @@ SELECT
     COUNT(*) AS jumlah_order
 FROM orders
 GROUP BY pickup_location
-ORDER BY jumlah_order DESC;
+ORDER BY jumlah_order DESC
+LIMIT 5;
